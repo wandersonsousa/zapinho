@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Zapinho",
+  "description": "Bulk messaging automation for WhatsApp Web",
+  "version": "1.0.0",
+  "permissions": ["sidePanel", "storage", "activeTab"],
+  "action": {
+    "default_title": "Zapinho",
+    "default_popup": "src/popup/index.html"
+  },
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "options_page": "src/options/index.html",
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["src/content/index.tsx"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["wppconnect-wa.js", "inject.js"],
+      "matches": ["https://web.whatsapp.com/*"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "zapinho",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.6.1",
+    "preact": "^10.25.4",
+    "primeicons": "^7.0.0",
+    "primereact": "^10.9.5",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.9.4",
+    "@types/chrome": "^0.0.304",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "@crxjs/vite-plugin": "^2.4.0"
+  }
+}
